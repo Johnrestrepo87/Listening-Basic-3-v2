@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="GkbB4hNp5vvM7" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:lom="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+	<metadata>
+		<schema>ADL SCORM</schema>
+		<schemaversion>1.2</schemaversion>
+		<lom:lom>
+			<lom:general>
+				<lom:title>
+					<lom:langstring>Listening Basic 3 v2</lom:langstring>
+				</lom:title>
+			</lom:general>
+			<lom:educational>
+				<lom:typicallearningtime>
+				<lom:datetime>01:00:00</lom:datetime>
+				</lom:typicallearningtime>
+			</lom:educational>
+		</lom:lom>
+	</metadata>
+	<organizations default="listening_basic_3_v2_organization">
+		<organization identifier="listening_basic_3_v2_organization">
+
+			<title>Listening Basic 3 v2</title>
+			<item identifier="CA6BA4B4-2DA4-4480-92A2-8D20BC67E59F" identifierref="resource">
+				<title>Listening Basic 3 v2</title>
+			</item>
+		</organization>
+	</organizations>
+	<resources>
+		<resource identifier="resource" type="webcontent" adlcp:scormtype="sco" href="res/index.html">
+			<file href="res/data/apple-touch-icon.png"/>
+<file href="res/data/audios/snd-21d6ab01ddcd8313f446d1e028f524ddcf51107d.mp3"/>
+<file href="res/data/audios/snd-30b94c92bbc1ee9bdf4f1795ca0846d54f4322bb.mp3"/>
+<file href="res/data/audios/snd-31d82cc24c7df46c2ff2ebb0265beabcabb5fb3e.mp3"/>
+<file href="res/data/audios/snd-32250052eee79270cde623d14fd893feddcfe59b.mp3"/>
+<file href="res/data/audios/snd-34b6aaf0acc35649a50067a4dd3a77cba90e66ab.mp3"/>
+<file href="res/data/audios/snd-712b269645a32b0665076d8fe4ea0ac7f0a709fa.mp3"/>
+<file href="res/data/audios/snd-7aa92c115ed98881da47f7c193f446bc9cecd07c.mp3"/>
+<file href="res/data/audios/snd-9f3ff72b698cc532e8b871f533bffe1a722a591f.mp3"/>
+<file href="res/data/audios/snd-a1f4984b5648fa940b3dcd72b7eeba377ef4c279.mp3"/>
+<file href="res/data/audios/snd-a8a686eca7fe95673a0d93d2f3213d80f502a713.mp3"/>
+<file href="res/data/audios/snd-ba5597cf1fb57445010ffb50c26955bbb78f7203.mp3"/>
+<file href="res/data/audios/snd-d3b5f8d1215f8672a9e6ec1f9115ef8306976a01.mp3"/>
+<file href="res/data/audios/snd-e2df5f3e8976452ecf81c19ca43dfb7b407b1471.mp3"/>
+<file href="res/data/audios/snd-f07c24ee548842534fcb1102edc7cb7f5c02fd1d.mp3"/>
+<file href="res/data/browsersupport.js"/>
+<file href="res/data/favicon.ico"/>
+<file href="res/data/fonts/fnt0.woff"/>
+<file href="res/data/fonts/fnt1.woff"/>
+<file href="res/data/fonts/fnt2.woff"/>
+<file href="res/data/goodbye.html"/>
+<file href="res/data/html5-unsupported.html"/>
+<file href="res/data/lms.js"/>
+<file href="res/data/player.js"/>
+<file href="res/index.html"/>
+
+		</resource>
+	</resources>
+</manifest>
